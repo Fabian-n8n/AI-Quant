@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source": "live",
-  "published_at": "2026-12-02T08:06:07.509328+00:00",
-  "timestamp": "2026-12-02T08:06:07.507217+00:00",
+  "published_at": "2026-12-02T08:21:13.182697+00:00",
+  "timestamp": "2026-12-02T08:21:13.180574+00:00",
   "session": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 89.80200199999899,
-    "model_age_days": 2.0806759259259258e-05,
+    "api_latency_ms": 57.79385200003162,
+    "model_age_days": 0.010503137268518517,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 62,
     "consecutive_errors": 0,
-    "started_at": "2026-12-02T08:05:56.883207+00:00",
+    "started_at": "2026-12-02T08:21:10.298717+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -40,7 +40,7 @@
   "regime": {
     "n_regimes": 6,
     "model_trained": "2026-12-02T08:06:05.709521+00:00",
-    "model_age_days": 2.0807037037037038e-05,
+    "model_age_days": 0.010503137523148149,
     "regime": "strong_bull",
     "confidence": 0.9999999999891145,
     "confirmed": true,
@@ -57,7 +57,7 @@
   "portfolio": {
     "equity": 96717.34,
     "cash": 77291.22,
-    "buying_power": 362768.61,
+    "buying_power": 362785.9,
     "daily_pnl": 0.0,
     "daily_pnl_pct": 0.0,
     "allocation": 0.20085457271674345,
@@ -87,7 +87,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "0m",
+      "held_for": "15m",
       "adopted": true
     },
     {
@@ -106,7 +106,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "0m",
+      "held_for": "15m",
       "adopted": true
     },
     {
@@ -144,7 +144,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "0m",
+      "held_for": "15m",
       "adopted": true
     },
     {
@@ -163,7 +163,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "0m",
+      "held_for": "15m",
       "adopted": true
     },
     {
@@ -182,7 +182,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "0m",
+      "held_for": "15m",
       "adopted": true
     },
     {
@@ -201,7 +201,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "0m",
+      "held_for": "15m",
       "adopted": true
     },
     {
@@ -220,7 +220,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "0m",
+      "held_for": "15m",
       "adopted": true
     }
   ],
@@ -892,14 +892,14 @@
   "system": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 89.80200199999899,
-    "model_age_days": 2.081033564814815e-05,
+    "api_latency_ms": 57.79385200003162,
+    "model_age_days": 0.010503141030092594,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 62,
     "consecutive_errors": 0,
-    "started_at": "2026-12-02T08:05:56.883207+00:00",
+    "started_at": "2026-12-02T08:21:10.298717+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -1535,7 +1535,7 @@
   ],
   "freshness": {
     "bar_timestamp": "2026-12-01T00:00:00",
-    "bar_age_hours": 32.1,
+    "bar_age_hours": 32.35,
     "timeframe": "1Day",
     "sip_delay_minutes": 16,
     "publish_cadence": "once per processed bar",
@@ -1549,8 +1549,8 @@
     "session_state": {
       "state": "closed",
       "label": "Market closed",
-      "detail": "Opens in 6.4 hours. Orders rest until then.",
-      "hours_until_change": 6.4
+      "detail": "Opens in 6.2 hours. Orders rest until then.",
+      "hours_until_change": 6.15
     },
     "timeframe": "1Day",
     "acts_on": "the next session open",
@@ -3478,14 +3478,14 @@
         "exit_at": null,
         "exit_reason": null,
         "stop_price": 323.37,
-        "current_price": null,
-        "unrealised_pnl": null,
+        "current_price": 351.49,
+        "unrealised_pnl": 8.159999999999854,
         "realised_pnl": null,
-        "holding_days": null,
+        "holding_days": 0,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
-        "trail_pct": 0.077325
+        "trail_pct": 0.080002
       },
       {
         "id": 126,
@@ -3497,14 +3497,14 @@
         "exit_at": null,
         "exit_reason": null,
         "stop_price": 241.18,
-        "current_price": null,
-        "unrealised_pnl": null,
+        "current_price": 262.15,
+        "unrealised_pnl": 86.23999999999978,
         "realised_pnl": null,
-        "holding_days": null,
+        "holding_days": 0,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
-        "trail_pct": 0.05163
+        "trail_pct": 0.079992
       },
       {
         "id": 127,
@@ -3516,14 +3516,14 @@
         "exit_at": null,
         "exit_reason": null,
         "stop_price": 274.34,
-        "current_price": null,
-        "unrealised_pnl": null,
+        "current_price": 298.2,
+        "unrealised_pnl": 19.4399999999996,
         "realised_pnl": null,
-        "holding_days": null,
+        "holding_days": 0,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
-        "trail_pct": 0.073301
+        "trail_pct": 0.080013
       },
       {
         "id": 128,
@@ -3535,14 +3535,14 @@
         "exit_at": null,
         "exit_reason": null,
         "stop_price": 596.06,
-        "current_price": null,
-        "unrealised_pnl": null,
+        "current_price": 647.89,
+        "unrealised_pnl": 54.11999999999989,
         "realised_pnl": null,
-        "holding_days": null,
+        "holding_days": 0,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
-        "trail_pct": 0.060376
+        "trail_pct": 0.079998
       },
       {
         "id": 129,
@@ -3554,14 +3554,14 @@
         "exit_at": null,
         "exit_reason": null,
         "stop_price": 437.26,
-        "current_price": null,
-        "unrealised_pnl": null,
+        "current_price": 475.285,
+        "unrealised_pnl": -36.024999999999636,
         "realised_pnl": null,
-        "holding_days": null,
+        "holding_days": 0,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
-        "trail_pct": 0.093743
+        "trail_pct": 0.080005
       },
       {
         "id": 130,
@@ -3573,14 +3573,14 @@
         "exit_at": null,
         "exit_reason": null,
         "stop_price": 679.71,
-        "current_price": null,
-        "unrealised_pnl": null,
+        "current_price": 738.82,
+        "unrealised_pnl": 8.079999000000043,
         "realised_pnl": null,
-        "holding_days": null,
+        "holding_days": 0,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
-        "trail_pct": 0.07664
+        "trail_pct": 0.080006
       },
       {
         "id": 131,
@@ -3592,14 +3592,14 @@
         "exit_at": null,
         "exit_reason": null,
         "stop_price": 389.44,
-        "current_price": null,
-        "unrealised_pnl": null,
+        "current_price": 423.3,
+        "unrealised_pnl": 16.600000000000023,
         "realised_pnl": null,
-        "holding_days": null,
+        "holding_days": 0,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
-        "trail_pct": 0.06159
+        "trail_pct": 0.079991
       },
       {
         "id": 21,
@@ -5225,8 +5225,8 @@
     ],
     "runs": [
       {
-        "id": 228,
-        "started_at": "2026-12-02T08:05:56+00:00",
+        "id": 229,
+        "started_at": "2026-12-02T08:21:10+00:00",
         "finished_at": null,
         "status": "running",
         "mode": "paper",
@@ -5235,6 +5235,19 @@
         "orders_submitted": 0,
         "regime": null,
         "equity": null,
+        "error": null
+      },
+      {
+        "id": 228,
+        "started_at": "2026-12-02T08:05:56+00:00",
+        "finished_at": "2026-12-02T08:06:07+00:00",
+        "status": "ok",
+        "mode": "paper",
+        "trigger": "loop",
+        "bars_processed": 62,
+        "orders_submitted": 0,
+        "regime": "euphoria",
+        "equity": 96717.34,
         "error": null
       },
       {
@@ -5469,19 +5482,6 @@
         "orders_submitted": 0,
         "regime": "bull",
         "equity": 97707.46,
-        "error": null
-      },
-      {
-        "id": 209,
-        "started_at": "2026-11-14T01:26:16+00:00",
-        "finished_at": "2026-11-14T01:26:26+00:00",
-        "status": "ok",
-        "mode": "paper",
-        "trigger": "manual",
-        "bars_processed": 52,
-        "orders_submitted": 5,
-        "regime": "bull",
-        "equity": 98296.51000000001,
         "error": null
       }
     ],
