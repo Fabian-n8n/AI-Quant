@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source": "live",
-  "published_at": "2026-12-02T08:36:18.218991+00:00",
-  "timestamp": "2026-12-02T08:36:18.216793+00:00",
+  "published_at": "2026-12-02T08:51:22.860757+00:00",
+  "timestamp": "2026-12-02T08:51:22.858562+00:00",
   "session": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 61.5781879998849,
-    "model_age_days": 0.02097809363425926,
+    "api_latency_ms": 60.10396900001069,
+    "model_age_days": 0.031448484375,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 62,
     "consecutive_errors": 0,
-    "started_at": "2026-12-02T08:36:15.273784+00:00",
+    "started_at": "2026-12-02T08:51:20.036243+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -40,7 +40,7 @@
   "regime": {
     "n_regimes": 6,
     "model_trained": "2026-12-02T08:06:05.709521+00:00",
-    "model_age_days": 0.020978093912037036,
+    "model_age_days": 0.03144848460648148,
     "regime": "strong_bull",
     "confidence": 0.999999999988967,
     "confirmed": true,
@@ -57,7 +57,7 @@
   "portfolio": {
     "equity": 96717.33,
     "cash": 77291.21,
-    "buying_power": 362770.11,
+    "buying_power": 362772.45,
     "daily_pnl": 0.0,
     "daily_pnl_pct": 0.0,
     "allocation": 0.20085459348391854,
@@ -87,7 +87,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "30m",
+      "held_for": "45m",
       "adopted": true
     },
     {
@@ -106,7 +106,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "30m",
+      "held_for": "45m",
       "adopted": true
     },
     {
@@ -144,7 +144,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "30m",
+      "held_for": "45m",
       "adopted": true
     },
     {
@@ -163,7 +163,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "30m",
+      "held_for": "45m",
       "adopted": true
     },
     {
@@ -182,7 +182,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "30m",
+      "held_for": "45m",
       "adopted": true
     },
     {
@@ -201,7 +201,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "30m",
+      "held_for": "45m",
       "adopted": true
     },
     {
@@ -220,7 +220,7 @@
       "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 0,
-      "held_for": "30m",
+      "held_for": "45m",
       "adopted": true
     }
   ],
@@ -892,14 +892,14 @@
   "system": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 61.5781879998849,
-    "model_age_days": 0.020978097129629628,
+    "api_latency_ms": 60.10396900001069,
+    "model_age_days": 0.031448488136574075,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 62,
     "consecutive_errors": 0,
-    "started_at": "2026-12-02T08:36:15.273784+00:00",
+    "started_at": "2026-12-02T08:51:20.036243+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -1535,7 +1535,7 @@
   ],
   "freshness": {
     "bar_timestamp": "2026-12-01T00:00:00",
-    "bar_age_hours": 32.61,
+    "bar_age_hours": 32.86,
     "timeframe": "1Day",
     "sip_delay_minutes": 16,
     "publish_cadence": "once per processed bar",
@@ -1549,8 +1549,8 @@
     "session_state": {
       "state": "closed",
       "label": "Market closed",
-      "detail": "Opens in 5.9 hours. Orders rest until then.",
-      "hours_until_change": 5.89
+      "detail": "Opens in 5.6 hours. Orders rest until then.",
+      "hours_until_change": 5.64
     },
     "timeframe": "1Day",
     "acts_on": "the next session open",
@@ -5226,7 +5226,7 @@
     "runs": [
       {
         "id": 229,
-        "started_at": "2026-12-02T08:36:15+00:00",
+        "started_at": "2026-12-02T08:51:20+00:00",
         "finished_at": null,
         "status": "running",
         "mode": "paper",
