@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source": "live",
-  "published_at": "2026-12-15T08:03:00.538756+00:00",
-  "timestamp": "2026-12-15T08:03:00.535843+00:00",
+  "published_at": "2026-12-15T08:18:07.319633+00:00",
+  "timestamp": "2026-12-15T08:18:07.316499+00:00",
   "session": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 161.59898900002645,
-    "model_age_days": 0.01052640099537037,
+    "api_latency_ms": 160.231192999845,
+    "model_age_days": 0.02102154747685185,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 69,
     "consecutive_errors": 0,
-    "started_at": "2026-12-15T08:02:55.967176+00:00",
+    "started_at": "2026-12-15T08:18:02.630230+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -40,7 +40,7 @@
   "regime": {
     "n_regimes": 7,
     "model_trained": "2026-12-15T07:47:51.054808+00:00",
-    "model_age_days": 0.010526401296296296,
+    "model_age_days": 0.021021547789351853,
     "regime": "euphoria",
     "confidence": 0.99999998444269,
     "confirmed": true,
@@ -57,7 +57,7 @@
   "portfolio": {
     "equity": 95905.83,
     "cash": 86269.24,
-    "buying_power": 371901.77,
+    "buying_power": 371895.64,
     "daily_pnl": 0.0,
     "daily_pnl_pct": 0.0,
     "allocation": 0.10047971014900763,
@@ -124,8 +124,8 @@
       "regime_at_entry": "unknown",
       "regime_current": "unknown",
       "regime_changed": false,
-      "holding_periods": 12,
-      "held_for": "12d",
+      "holding_periods": 13,
+      "held_for": "13d",
       "adopted": true
     },
     {
@@ -770,14 +770,14 @@
   "system": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 161.59898900002645,
-    "model_age_days": 0.010526405451388889,
+    "api_latency_ms": 160.231192999845,
+    "model_age_days": 0.021021552037037036,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 69,
     "consecutive_errors": 0,
-    "started_at": "2026-12-15T08:02:55.967176+00:00",
+    "started_at": "2026-12-15T08:18:02.630230+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -1476,7 +1476,7 @@
   ],
   "freshness": {
     "bar_timestamp": "2026-12-14T00:00:00",
-    "bar_age_hours": 32.05,
+    "bar_age_hours": 32.3,
     "timeframe": "1Day",
     "sip_delay_minutes": 16,
     "publish_cadence": "once per processed bar",
@@ -1490,8 +1490,8 @@
     "session_state": {
       "state": "closed",
       "label": "Market closed",
-      "detail": "Opens in 6.5 hours. Orders rest until then.",
-      "hours_until_change": 6.45
+      "detail": "Opens in 6.2 hours. Orders rest until then.",
+      "hours_until_change": 6.2
     },
     "timeframe": "1Day",
     "acts_on": "the next session open",
@@ -3460,7 +3460,7 @@
         "current_price": 659.07,
         "unrealised_pnl": 98.84000000000015,
         "realised_pnl": null,
-        "holding_days": 12,
+        "holding_days": 13,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
@@ -5091,7 +5091,7 @@
     "runs": [
       {
         "id": 242,
-        "started_at": "2026-12-15T08:02:55+00:00",
+        "started_at": "2026-12-15T08:18:02+00:00",
         "finished_at": null,
         "status": "running",
         "mode": "paper",
