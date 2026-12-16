@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source": "live",
-  "published_at": "2026-12-16T04:48:01.979110+00:00",
-  "timestamp": "2026-12-16T04:48:01.977105+00:00",
+  "published_at": "2026-12-16T05:03:05.877869+00:00",
+  "timestamp": "2026-12-16T05:03:05.875669+00:00",
   "session": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 29.367648000004465,
-    "model_age_days": 7.602893518518518e-06,
+    "api_latency_ms": 29.61171100014326,
+    "model_age_days": 0.010469391840277778,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 69,
     "consecutive_errors": 0,
-    "started_at": "2026-12-16T04:47:51.009194+00:00",
+    "started_at": "2026-12-16T05:03:03.730302+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -40,7 +40,7 @@
   "regime": {
     "n_regimes": 7,
     "model_trained": "2026-12-16T04:48:01.320223+00:00",
-    "model_age_days": 7.603159722222222e-06,
+    "model_age_days": 0.010469392118055556,
     "regime": "strong_bear",
     "confidence": 0.9999999999909779,
     "confirmed": true,
@@ -57,7 +57,7 @@
   "portfolio": {
     "equity": 95782.38,
     "cash": 86269.24,
-    "buying_power": 371837.33,
+    "buying_power": 371882.41,
     "daily_pnl": 0.0,
     "daily_pnl_pct": 0.0,
     "allocation": 0.09932035516344445,
@@ -770,14 +770,14 @@
   "system": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 29.367648000004465,
-    "model_age_days": 7.606759259259259e-06,
+    "api_latency_ms": 29.61171100014326,
+    "model_age_days": 0.010469395949074074,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 69,
     "consecutive_errors": 0,
-    "started_at": "2026-12-16T04:47:51.009194+00:00",
+    "started_at": "2026-12-16T05:03:03.730302+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -1476,7 +1476,7 @@
   ],
   "freshness": {
     "bar_timestamp": "2026-12-15T00:00:00",
-    "bar_age_hours": 28.8,
+    "bar_age_hours": 29.05,
     "timeframe": "1Day",
     "sip_delay_minutes": 16,
     "publish_cadence": "once per processed bar",
@@ -1490,8 +1490,8 @@
     "session_state": {
       "state": "closed",
       "label": "Market closed",
-      "detail": "Opens in 9.7 hours. Orders rest until then.",
-      "hours_until_change": 9.7
+      "detail": "Opens in 9.4 hours. Orders rest until then.",
+      "hours_until_change": 9.45
     },
     "timeframe": "1Day",
     "acts_on": "the next session open",
@@ -5091,7 +5091,7 @@
     "runs": [
       {
         "id": 243,
-        "started_at": "2026-12-16T04:47:51+00:00",
+        "started_at": "2026-12-16T05:03:03+00:00",
         "finished_at": null,
         "status": "running",
         "mode": "paper",
