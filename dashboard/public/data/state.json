@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source": "live",
-  "published_at": "2026-12-17T22:18:31.707101+00:00",
-  "timestamp": "2026-12-17T22:18:31.705323+00:00",
+  "published_at": "2026-12-18T00:31:08.717782+00:00",
+  "timestamp": "2026-12-18T00:31:08.716227+00:00",
   "session": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 207.40106000000935,
-    "model_age_days": 3.1746805555555553e-05,
+    "api_latency_ms": 215.06710599999224,
+    "model_age_days": 3.526449074074074e-05,
     "paper": true,
     "mode": "live",
     "market_open": false,
-    "bars_processed": 71,
+    "bars_processed": 72,
     "consecutive_errors": 0,
-    "started_at": "2026-12-17T22:18:21.603756+00:00",
+    "started_at": "2026-12-18T00:30:58.669426+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -39,10 +39,10 @@
   },
   "regime": {
     "n_regimes": 6,
-    "model_trained": "2026-12-17T22:18:28.962412+00:00",
-    "model_age_days": 3.1747175925925926e-05,
+    "model_trained": "2026-12-18T00:31:05.669380+00:00",
+    "model_age_days": 3.5264687500000004e-05,
     "regime": "weak_bear",
-    "confidence": 0.9999105886246875,
+    "confidence": 0.9999087434393756,
     "confirmed": true,
     "consecutive_bars": 1,
     "flicker_rate": 0,
@@ -57,7 +57,7 @@
   "portfolio": {
     "equity": 96014.28,
     "cash": 88816.24,
-    "buying_power": 375351.18,
+    "buying_power": 375347.85,
     "daily_pnl": 0.0,
     "daily_pnl_pct": 0.0,
     "allocation": 0.0749684317791062,
@@ -84,9 +84,9 @@
       "unrealised_pnl_pct": -0.0005458515283841592,
       "distance_to_stop_pct": 0.0033861277990169555,
       "regime_at_entry": "unknown",
-      "regime_current": "unknown",
+      "regime_current": "weak_bear",
       "regime_changed": false,
-      "holding_periods": 84,
+      "holding_periods": 85,
       "held_for": "84d",
       "adopted": true
     },
@@ -103,9 +103,9 @@
       "unrealised_pnl_pct": 0.10884986443029188,
       "distance_to_stop_pct": 0.03011046189277939,
       "regime_at_entry": "unknown",
-      "regime_current": "unknown",
+      "regime_current": "weak_bear",
       "regime_changed": false,
-      "holding_periods": 15,
+      "holding_periods": 16,
       "held_for": "15d",
       "adopted": true
     },
@@ -122,9 +122,9 @@
       "unrealised_pnl_pct": 0.07213357052359468,
       "distance_to_stop_pct": 0.04580231065468543,
       "regime_at_entry": "unknown",
-      "regime_current": "unknown",
+      "regime_current": "weak_bear",
       "regime_changed": false,
-      "holding_periods": 13,
+      "holding_periods": 14,
       "held_for": "13d",
       "adopted": true
     }
@@ -750,14 +750,14 @@
   "system": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 207.40106000000935,
-    "model_age_days": 3.175068287037037e-05,
+    "api_latency_ms": 215.06710599999224,
+    "model_age_days": 3.52675e-05,
     "paper": true,
     "mode": "live",
     "market_open": false,
-    "bars_processed": 71,
+    "bars_processed": 72,
     "consecutive_errors": 0,
-    "started_at": "2026-12-17T22:18:21.603756+00:00",
+    "started_at": "2026-12-18T00:30:58.669426+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -1137,6 +1137,11 @@
       "t": "2026-12-16",
       "equity": 96014.28,
       "peak": 96028.53
+    },
+    {
+      "t": "2026-12-17",
+      "equity": 96014.28,
+      "peak": 96028.52
     }
   ],
   "regime_history": [
@@ -1423,58 +1428,62 @@
     {
       "t": "2026-12-16",
       "regime": "crash"
+    },
+    {
+      "t": "2026-12-17",
+      "regime": "weak_bear"
     }
   ],
   "regime_mix": [
     {
       "regime": "weak_bear",
-      "bars": 22,
-      "pct": 0.30985915492957744
+      "bars": 23,
+      "pct": 0.3194444444444444
     },
     {
       "regime": "neutral",
       "bars": 15,
-      "pct": 0.2112676056338028
+      "pct": 0.20833333333333334
     },
     {
       "regime": "strong_bull",
       "bars": 10,
-      "pct": 0.14084507042253522
+      "pct": 0.1388888888888889
     },
     {
       "regime": "weak_bull",
       "bars": 10,
-      "pct": 0.14084507042253522
+      "pct": 0.1388888888888889
     },
     {
       "regime": "crash",
       "bars": 5,
-      "pct": 0.07042253521126761
+      "pct": 0.06944444444444445
     },
     {
       "regime": "strong_bear",
       "bars": 3,
-      "pct": 0.04225352112676056
+      "pct": 0.041666666666666664
     },
     {
       "regime": "bear",
       "bars": 3,
-      "pct": 0.04225352112676056
+      "pct": 0.041666666666666664
     },
     {
       "regime": "bull",
       "bars": 2,
-      "pct": 0.028169014084507043
+      "pct": 0.027777777777777776
     },
     {
       "regime": "euphoria",
       "bars": 1,
-      "pct": 0.014084507042253521
+      "pct": 0.013888888888888888
     }
   ],
   "freshness": {
     "bar_timestamp": "2026-12-17T00:00:00",
-    "bar_age_hours": 22.31,
+    "bar_age_hours": 24.52,
     "timeframe": "1Day",
     "sip_delay_minutes": 16,
     "publish_cadence": "once per processed bar",
@@ -1488,8 +1497,8 @@
     "session_state": {
       "state": "closed",
       "label": "Market closed",
-      "detail": "Opens in 16.2 hours. Orders rest until then.",
-      "hours_until_change": 16.19
+      "detail": "Opens in 14.0 hours. Orders rest until then.",
+      "hours_until_change": 13.98
     },
     "timeframe": "1Day",
     "acts_on": "the next session open",
@@ -3420,7 +3429,7 @@
         "current_price": 194.75,
         "unrealised_pnl": 91.71999899999992,
         "realised_pnl": null,
-        "holding_days": 13,
+        "holding_days": 14,
         "regime_at_entry": "unknown",
         "locked_pnl": 29.28,
         "locked_pct": 0.023027,
@@ -3439,7 +3448,7 @@
         "current_price": 703.41,
         "unrealised_pnl": 276.1999999999998,
         "realised_pnl": null,
-        "holding_days": 15,
+        "holding_days": 16,
         "regime_at_entry": "unknown",
         "locked_pnl": 191.48,
         "locked_pct": 0.075462,
@@ -3458,7 +3467,7 @@
         "current_price": 91.55,
         "unrealised_pnl": -1.6499999999996362,
         "realised_pnl": null,
-        "holding_days": 84,
+        "holding_days": 85,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
@@ -5070,11 +5079,11 @@
     "runs": [
       {
         "id": 246,
-        "started_at": "2026-12-17T22:18:21+00:00",
+        "started_at": "2026-12-18T00:30:58+00:00",
         "finished_at": null,
         "status": "running",
         "mode": "paper",
-        "trigger": "loop",
+        "trigger": "manual",
         "bars_processed": 0,
         "orders_submitted": 0,
         "regime": null,
