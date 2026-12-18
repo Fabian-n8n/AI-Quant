@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source": "live",
-  "published_at": "2026-12-18T00:31:08.717782+00:00",
-  "timestamp": "2026-12-18T00:31:08.716227+00:00",
+  "published_at": "2026-12-18T16:23:54.758439+00:00",
+  "timestamp": "2026-12-18T16:23:54.755691+00:00",
   "session": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 215.06710599999224,
-    "model_age_days": 3.526449074074074e-05,
+    "api_latency_ms": 13.691743999999062,
+    "model_age_days": 1.4202685185185185e-05,
     "paper": true,
     "mode": "live",
-    "market_open": false,
+    "market_open": true,
     "bars_processed": 72,
     "consecutive_errors": 0,
-    "started_at": "2026-12-18T00:30:58.669426+00:00",
+    "started_at": "2026-12-18T16:23:42.919802+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -38,11 +38,11 @@
     "timeframe": "1Day"
   },
   "regime": {
-    "n_regimes": 6,
-    "model_trained": "2026-12-18T00:31:05.669380+00:00",
-    "model_age_days": 3.5264687500000004e-05,
-    "regime": "weak_bear",
-    "confidence": 0.9999087434393756,
+    "n_regimes": 5,
+    "model_trained": "2026-12-18T16:23:53.528588+00:00",
+    "model_age_days": 1.4202974537037035e-05,
+    "regime": "bull",
+    "confidence": 0.9999999998515552,
     "confirmed": true,
     "consecutive_bars": 1,
     "flicker_rate": 0,
@@ -50,24 +50,24 @@
     "flicker_threshold": 4,
     "is_flickering": false,
     "size_multiplier": 1.0,
-    "volatility_rank": "mid",
-    "raw_regime": "weak_bear",
-    "timestamp": "2026-12-17T00:00:00"
+    "volatility_rank": "high",
+    "raw_regime": "bull",
+    "timestamp": "2026-12-18T00:00:00"
   },
   "portfolio": {
-    "equity": 96014.28,
+    "equity": 96116.6,
     "cash": 88816.24,
-    "buying_power": 375347.85,
-    "daily_pnl": 0.0,
-    "daily_pnl_pct": 0.0,
-    "allocation": 0.0749684317791062,
+    "buying_power": 375705.95,
+    "daily_pnl": -0.6499999999941792,
+    "daily_pnl_pct": -6.762573835541271e-06,
+    "allocation": 0.07595311319792834,
     "target_allocation": 0.6,
-    "leverage": 0.0749684317791062,
-    "gross_exposure": 0.0749684317791062,
+    "leverage": 0.07595311319792834,
+    "gross_exposure": 0.07595311319792834,
     "n_positions": 3,
-    "unrealised_pnl": 366.2699990000001,
-    "peak_equity": 96028.5249461217,
-    "day_start_equity": 96014.28,
+    "unrealised_pnl": 468.5849989999999,
+    "peak_equity": 96131.51022303783,
+    "day_start_equity": 96117.25,
     "daily_trades": 0
   },
   "positions": [
@@ -76,18 +76,18 @@
       "direction": "LONG",
       "quantity": 33.0,
       "entry_price": 91.6,
-      "current_price": 91.55,
-      "market_value": 3021.15,
+      "current_price": 91.57,
+      "market_value": 3021.81,
       "stop_loss": 91.24,
       "has_stop": true,
-      "unrealised_pnl": -1.6499999999996362,
-      "unrealised_pnl_pct": -0.0005458515283841592,
-      "distance_to_stop_pct": 0.0033861277990169555,
+      "unrealised_pnl": -0.9899999999997817,
+      "unrealised_pnl_pct": -0.0003275109170304955,
+      "distance_to_stop_pct": 0.003603800371300626,
       "regime_at_entry": "unknown",
-      "regime_current": "weak_bear",
+      "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 85,
-      "held_for": "84d",
+      "held_for": "85d",
       "adopted": true
     },
     {
@@ -95,18 +95,18 @@
       "direction": "LONG",
       "quantity": 4.0,
       "entry_price": 634.36,
-      "current_price": 703.41,
-      "market_value": 2813.64,
-      "stop_loss": 682.23,
+      "current_price": 711.63,
+      "market_value": 2846.52,
+      "stop_loss": 685.9576971175162,
       "has_stop": true,
-      "unrealised_pnl": 276.1999999999998,
-      "unrealised_pnl_pct": 0.10884986443029188,
-      "distance_to_stop_pct": 0.03011046189277939,
+      "unrealised_pnl": 309.0799999999999,
+      "unrealised_pnl_pct": 0.12180780629295665,
+      "distance_to_stop_pct": 0.036075352194938085,
       "regime_at_entry": "unknown",
-      "regime_current": "weak_bear",
+      "regime_current": "unknown",
       "regime_changed": false,
       "holding_periods": 16,
-      "held_for": "15d",
+      "held_for": "16d",
       "adopted": true
     },
     {
@@ -114,17 +114,17 @@
       "direction": "LONG",
       "quantity": 7.0,
       "entry_price": 181.647143,
-      "current_price": 194.75,
-      "market_value": 1363.25,
-      "stop_loss": 185.83,
+      "current_price": 204.575,
+      "market_value": 1432.0249999999999,
+      "stop_loss": 195.6796343713858,
       "has_stop": true,
-      "unrealised_pnl": 91.71999899999992,
-      "unrealised_pnl_pct": 0.07213357052359468,
-      "distance_to_stop_pct": 0.04580231065468543,
+      "unrealised_pnl": 160.49499899999978,
+      "unrealised_pnl_pct": 0.12622195219442547,
+      "distance_to_stop_pct": 0.04348217342595235,
       "regime_at_entry": "unknown",
-      "regime_current": "weak_bear",
+      "regime_current": "unknown",
       "regime_changed": false,
-      "holding_periods": 14,
+      "holding_periods": 13,
       "held_for": "13d",
       "adopted": true
     }
@@ -145,13 +145,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.021588,
-      "atr_pct": 0.018979,
-      "return_20d": -0.015147,
+      "price_vs_ema50": -0.012682,
+      "atr_pct": 0.018388,
+      "return_20d": 0.013061,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -175,14 +175,14 @@
       "stop_atr_mult": 0.0,
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
-      "trend": "below",
-      "price_vs_ema50": -0.006584,
-      "atr_pct": 0.027003,
-      "return_20d": 0.011948,
+      "trend": "above",
+      "price_vs_ema50": 0.00164,
+      "atr_pct": 0.026019,
+      "return_20d": 0.043284,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -207,13 +207,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.039331,
-      "atr_pct": 0.021426,
-      "return_20d": -0.0673,
+      "price_vs_ema50": -0.014422,
+      "atr_pct": 0.021696,
+      "return_20d": -0.034807,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -238,13 +238,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.093642,
-      "atr_pct": 0.035377,
-      "return_20d": -0.134257,
+      "price_vs_ema50": -0.06849,
+      "atr_pct": 0.033934,
+      "return_20d": -0.096669,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -269,13 +269,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.169826,
-      "atr_pct": 0.069811,
-      "return_20d": -0.087374,
+      "price_vs_ema50": -0.168133,
+      "atr_pct": 0.066886,
+      "return_20d": -0.060762,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -294,22 +294,22 @@
       "shares": 0.0,
       "notional": 0.0,
       "entry_price": 634.36,
-      "stop_loss": 682.23,
-      "stop_distance_pct": -0.07546188284254998,
+      "stop_loss": 685.9576971175162,
+      "stop_distance_pct": -0.08133819458590735,
       "stop_atr_mult": 0.0,
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "above",
-      "price_vs_ema50": 0.087156,
-      "atr_pct": 0.037739,
-      "return_20d": 0.141828,
+      "price_vs_ema50": 0.094828,
+      "atr_pct": 0.035926,
+      "return_20d": 0.193385,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": true,
-      "locked_pnl": 191.48,
-      "locked_pct": 0.075462,
+      "locked_pnl": 206.39,
+      "locked_pct": 0.081338,
       "held_quantity": 4.0,
       "rejection_reason": null,
       "reason": "no signal: not enough history for this symbol",
@@ -332,13 +332,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "above",
-      "price_vs_ema50": 0.014138,
-      "atr_pct": 0.032577,
-      "return_20d": -0.031038,
+      "price_vs_ema50": 0.035578,
+      "atr_pct": 0.031465,
+      "return_20d": 0.030812,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -363,13 +363,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.052587,
-      "atr_pct": 0.036689,
-      "return_20d": -0.008922,
+      "price_vs_ema50": -0.046043,
+      "atr_pct": 0.035536,
+      "return_20d": 0.03178,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -394,13 +394,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "above",
-      "price_vs_ema50": 0.053532,
-      "atr_pct": 0.074122,
-      "return_20d": -0.043309,
+      "price_vs_ema50": 0.042756,
+      "atr_pct": 0.071683,
+      "return_20d": 0.027965,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -424,14 +424,14 @@
       "stop_atr_mult": 0.0,
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
-      "trend": "below",
-      "price_vs_ema50": -0.004826,
-      "atr_pct": 0.048991,
-      "return_20d": -0.020041,
+      "trend": "above",
+      "price_vs_ema50": 0.033484,
+      "atr_pct": 0.047055,
+      "return_20d": 0.044417,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -456,13 +456,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "above",
-      "price_vs_ema50": 0.147754,
-      "atr_pct": 0.049752,
-      "return_20d": 0.098856,
+      "price_vs_ema50": 0.139152,
+      "atr_pct": 0.047881,
+      "return_20d": 0.120265,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -481,22 +481,22 @@
       "shares": 0.0,
       "notional": 0.0,
       "entry_price": 181.647143,
-      "stop_loss": 185.83,
-      "stop_distance_pct": -0.023027375663155974,
+      "stop_loss": 195.6796343713858,
+      "stop_distance_pct": -0.07725137395299296,
       "stop_atr_mult": 0.0,
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "above",
-      "price_vs_ema50": 0.100761,
-      "atr_pct": 0.045117,
-      "return_20d": 0.243378,
+      "price_vs_ema50": 0.149692,
+      "atr_pct": 0.044113,
+      "return_20d": 0.332054,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": true,
-      "locked_pnl": 29.28,
-      "locked_pct": 0.023027,
+      "locked_pnl": 98.23,
+      "locked_pct": 0.077251,
       "held_quantity": 7.0,
       "rejection_reason": null,
       "reason": "no signal: not enough history for this symbol",
@@ -519,13 +519,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.255993,
-      "atr_pct": 0.082373,
-      "return_20d": -0.159624,
+      "price_vs_ema50": -0.249705,
+      "atr_pct": 0.079564,
+      "return_20d": -0.148434,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -550,13 +550,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.081073,
-      "atr_pct": 0.077124,
-      "return_20d": 0.043906,
+      "price_vs_ema50": -0.08146,
+      "atr_pct": 0.073856,
+      "return_20d": 0.063129,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -581,13 +581,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.003963,
-      "atr_pct": 0.009737,
-      "return_20d": 0.004488,
+      "price_vs_ema50": -0.005853,
+      "atr_pct": 0.009517,
+      "return_20d": 0.00056,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -611,14 +611,14 @@
       "stop_atr_mult": 0.0,
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
-      "trend": "above",
-      "price_vs_ema50": 0.000236,
-      "atr_pct": 0.005279,
-      "return_20d": 0.005515,
+      "trend": "below",
+      "price_vs_ema50": -0.001798,
+      "atr_pct": 0.005252,
+      "return_20d": 0.001597,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -643,13 +643,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.042667,
-      "atr_pct": 0.022135,
-      "return_20d": -0.005862,
+      "price_vs_ema50": -0.054729,
+      "atr_pct": 0.022361,
+      "return_20d": -0.003013,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -674,13 +674,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "below",
-      "price_vs_ema50": -0.041445,
-      "atr_pct": 0.014597,
-      "return_20d": -0.010844,
+      "price_vs_ema50": -0.041467,
+      "atr_pct": 0.01386,
+      "return_20d": -0.016205,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": false,
       "locked_pnl": null,
       "locked_pct": null,
@@ -705,13 +705,13 @@
       "risk_dollars": 0.0,
       "risk_pct_of_equity": 0.0,
       "trend": "above",
-      "price_vs_ema50": 0.000615,
-      "atr_pct": 0.000264,
-      "return_20d": -0.000218,
+      "price_vs_ema50": 0.000985,
+      "atr_pct": 0.000277,
+      "return_20d": 8.2e-05,
       "strategy": "",
-      "regime": "weak_bear",
-      "regime_confidence": 0.9999,
-      "volatility_rank": "mid",
+      "regime": "bull",
+      "regime_confidence": 1.0,
+      "volatility_rank": "high",
       "held": true,
       "locked_pnl": null,
       "locked_pct": null,
@@ -741,23 +741,23 @@
       "max_risk_per_trade": 0.01
     },
     "drawdowns": {
-      "daily": 0.0,
-      "weekly": 0.0,
-      "from_peak": -0.00014834077821868075
+      "daily": -6.762573835583652e-06,
+      "weekly": -6.449704351263463e-06,
+      "from_peak": -0.0001551023488888248
     },
     "breaker_now": "none"
   },
   "system": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 215.06710599999224,
-    "model_age_days": 3.52675e-05,
+    "api_latency_ms": 13.691743999999062,
+    "model_age_days": 1.4206493055555556e-05,
     "paper": true,
     "mode": "live",
-    "market_open": false,
+    "market_open": true,
     "bars_processed": 72,
     "consecutive_errors": 0,
-    "started_at": "2026-12-18T00:30:58.669426+00:00",
+    "started_at": "2026-12-18T16:23:42.919802+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -785,363 +785,363 @@
   "equity_history": [
     {
       "t": "2026-09-04",
-      "equity": 96028.5,
-      "peak": 96028.5
+      "equity": 96131.49,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-04",
-      "equity": 96028.5,
-      "peak": 96028.5
+      "equity": 96131.49,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-04",
-      "equity": 96028.5,
-      "peak": 96028.5
+      "equity": 96131.49,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-08",
-      "equity": 96028.27,
-      "peak": 96028.5
+      "equity": 96131.26,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-09",
-      "equity": 96028.27,
-      "peak": 96028.5
+      "equity": 96131.26,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-10",
-      "equity": 96015.16,
-      "peak": 96028.5
+      "equity": 96118.13,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-11",
-      "equity": 96014.91,
-      "peak": 96028.5
+      "equity": 96117.88,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-14",
-      "equity": 96014.91,
-      "peak": 96028.49
+      "equity": 96117.88,
+      "peak": 96131.48
     },
     {
       "t": "2026-09-15",
-      "equity": 96014.91,
-      "peak": 96028.5
+      "equity": 96117.88,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-16",
-      "equity": 96014.91,
-      "peak": 96028.49
+      "equity": 96117.88,
+      "peak": 96131.48
     },
     {
       "t": "2026-09-17",
-      "equity": 96014.91,
-      "peak": 96028.5
+      "equity": 96117.88,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-18",
-      "equity": 96014.92,
-      "peak": 96028.5
+      "equity": 96117.89,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-21",
-      "equity": 96014.92,
-      "peak": 96028.5
+      "equity": 96117.89,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-22",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-23",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-24",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-25",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-28",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-09-29",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-09-30",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-01",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-02",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-05",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-10-06",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-10-07",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-10-08",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-09",
-      "equity": 96015.28,
-      "peak": 96028.5
+      "equity": 96118.25,
+      "peak": 96131.49
     },
     {
       "t": "2026-10-12",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-13",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-14",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-15",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-16",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-19",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-20",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-21",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-22",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-23",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-26",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-27",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-28",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-10-29",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-10-30",
-      "equity": 96015.28,
-      "peak": 96028.51
+      "equity": 96118.25,
+      "peak": 96131.5
     },
     {
       "t": "2026-11-02",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-03",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-04",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-05",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-06",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-09",
-      "equity": 96015.28,
-      "peak": 96028.53
+      "equity": 96118.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-11-10",
-      "equity": 96015.28,
-      "peak": 96028.53
+      "equity": 96118.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-11-11",
-      "equity": 96015.28,
-      "peak": 96028.53
+      "equity": 96118.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-11-12",
-      "equity": 96015.28,
-      "peak": 96028.53
+      "equity": 96118.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-11-13",
-      "equity": 96015.28,
-      "peak": 96028.53
+      "equity": 96118.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-11-16",
-      "equity": 96015.28,
-      "peak": 96028.53
+      "equity": 96118.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-11-17",
-      "equity": 96015.28,
-      "peak": 96028.53
+      "equity": 96118.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-11-18",
-      "equity": 96015.28,
-      "peak": 96028.53
+      "equity": 96118.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-11-19",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-20",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-23",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-24",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-25",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-27",
-      "equity": 96015.28,
-      "peak": 96028.52
+      "equity": 96118.25,
+      "peak": 96131.51
     },
     {
       "t": "2026-11-30",
-      "equity": 96015.27,
-      "peak": 96028.51
+      "equity": 96118.24,
+      "peak": 96131.5
     },
     {
       "t": "2026-12-03",
-      "equity": 96014.26,
-      "peak": 96028.51
+      "equity": 96117.23,
+      "peak": 96131.5
     },
     {
       "t": "2026-12-04",
-      "equity": 96014.26,
-      "peak": 96028.51
+      "equity": 96117.23,
+      "peak": 96131.5
     },
     {
       "t": "2026-12-07",
-      "equity": 96014.26,
-      "peak": 96028.51
+      "equity": 96117.23,
+      "peak": 96131.5
     },
     {
       "t": "2026-12-08",
-      "equity": 96014.26,
-      "peak": 96028.51
+      "equity": 96117.23,
+      "peak": 96131.5
     },
     {
       "t": "2026-12-09",
-      "equity": 96014.26,
-      "peak": 96028.52
+      "equity": 96117.23,
+      "peak": 96131.51
     },
     {
       "t": "2026-12-10",
-      "equity": 96014.26,
-      "peak": 96028.52
+      "equity": 96117.23,
+      "peak": 96131.51
     },
     {
       "t": "2026-12-11",
-      "equity": 96014.25,
-      "peak": 96028.52
+      "equity": 96117.22,
+      "peak": 96131.51
     },
     {
       "t": "2026-12-15",
-      "equity": 96014.28,
-      "peak": 96028.53
+      "equity": 96117.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-12-16",
-      "equity": 96014.28,
-      "peak": 96028.53
+      "equity": 96117.25,
+      "peak": 96131.52
     },
     {
       "t": "2026-12-17",
-      "equity": 96014.28,
-      "peak": 96028.52
+      "equity": 96117.25,
+      "peak": 96131.51
     }
   ],
   "regime_history": [
@@ -1482,8 +1482,8 @@
     }
   ],
   "freshness": {
-    "bar_timestamp": "2026-12-17T00:00:00",
-    "bar_age_hours": 24.52,
+    "bar_timestamp": "2026-12-18T00:00:00",
+    "bar_age_hours": 16.4,
     "timeframe": "1Day",
     "sip_delay_minutes": 16,
     "publish_cadence": "once per processed bar",
@@ -1491,14 +1491,14 @@
     "realtime": false
   },
   "timing": {
-    "market_open": false,
-    "next_open": "2026-12-18T09:30:00-05:00",
+    "market_open": true,
+    "next_open": "2026-12-21T09:30:00-05:00",
     "next_close": "2026-12-18T16:00:00-05:00",
     "session_state": {
-      "state": "closed",
-      "label": "Market closed",
-      "detail": "Opens in 14.0 hours. Orders rest until then.",
-      "hours_until_change": 13.98
+      "state": "open",
+      "label": "Market open",
+      "detail": "Resting orders can fill now.",
+      "hours_until_change": 4.6
     },
     "timeframe": "1Day",
     "acts_on": "the next session open",
@@ -3425,15 +3425,15 @@
         "exit_price": null,
         "exit_at": null,
         "exit_reason": null,
-        "stop_price": 185.83,
-        "current_price": 194.75,
-        "unrealised_pnl": 91.71999899999992,
+        "stop_price": 195.6796343713858,
+        "current_price": 204.575,
+        "unrealised_pnl": 160.49499899999978,
         "realised_pnl": null,
-        "holding_days": 14,
+        "holding_days": 13,
         "regime_at_entry": "unknown",
-        "locked_pnl": 29.28,
-        "locked_pct": 0.023027,
-        "trail_pct": 0.045802
+        "locked_pnl": 98.23,
+        "locked_pct": 0.077251,
+        "trail_pct": 0.043482
       },
       {
         "id": 128,
@@ -3444,15 +3444,15 @@
         "exit_price": null,
         "exit_at": null,
         "exit_reason": null,
-        "stop_price": 682.23,
-        "current_price": 703.41,
-        "unrealised_pnl": 276.1999999999998,
+        "stop_price": 685.9576971175162,
+        "current_price": 711.63,
+        "unrealised_pnl": 309.0799999999999,
         "realised_pnl": null,
         "holding_days": 16,
         "regime_at_entry": "unknown",
-        "locked_pnl": 191.48,
-        "locked_pct": 0.075462,
-        "trail_pct": 0.03011
+        "locked_pnl": 206.39,
+        "locked_pct": 0.081338,
+        "trail_pct": 0.036075
       },
       {
         "id": 21,
@@ -3464,14 +3464,14 @@
         "exit_at": null,
         "exit_reason": null,
         "stop_price": 91.24,
-        "current_price": 91.55,
-        "unrealised_pnl": -1.6499999999996362,
+        "current_price": 91.57,
+        "unrealised_pnl": -0.9899999999997817,
         "realised_pnl": null,
         "holding_days": 85,
         "regime_at_entry": "unknown",
         "locked_pnl": null,
         "locked_pct": null,
-        "trail_pct": 0.003386
+        "trail_pct": 0.003604
       }
     ],
     "closed_positions": [
@@ -5078,16 +5078,29 @@
     ],
     "runs": [
       {
-        "id": 246,
-        "started_at": "2026-12-18T00:30:58+00:00",
+        "id": 247,
+        "started_at": "2026-12-18T16:23:42+00:00",
         "finished_at": null,
         "status": "running",
         "mode": "paper",
-        "trigger": "manual",
+        "trigger": "loop",
         "bars_processed": 0,
         "orders_submitted": 0,
         "regime": null,
         "equity": null,
+        "error": null
+      },
+      {
+        "id": 246,
+        "started_at": "2026-12-18T00:30:58+00:00",
+        "finished_at": "2026-12-18T00:31:08+00:00",
+        "status": "ok",
+        "mode": "paper",
+        "trigger": "manual",
+        "bars_processed": 72,
+        "orders_submitted": 0,
+        "regime": "weak_bear",
+        "equity": 96014.28,
         "error": null
       },
       {
@@ -5323,19 +5336,6 @@
         "regime": "euphoria",
         "equity": 96717.34,
         "error": null
-      },
-      {
-        "id": 227,
-        "started_at": "2026-12-01T09:55:04+00:00",
-        "finished_at": "2026-12-01T09:55:17+00:00",
-        "status": "ok",
-        "mode": "paper",
-        "trigger": "manual",
-        "bars_processed": 62,
-        "orders_submitted": 11,
-        "regime": "euphoria",
-        "equity": 96570.13,
-        "error": null
       }
     ],
     "expectancy": {
@@ -5346,7 +5346,7 @@
       "avg_loss": -85.85025433333335
     },
     "locked": {
-      "locked_total": 220.76,
+      "locked_total": 304.62,
       "locked_count": 2,
       "n_positions": 3
     }
