@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source": "live",
-  "published_at": "2026-12-24T18:52:50.501261+00:00",
-  "timestamp": "2026-12-24T18:52:50.498998+00:00",
+  "published_at": "2026-12-24T19:07:55.025938+00:00",
+  "timestamp": "2026-12-24T19:07:55.023568+00:00",
   "session": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 26.63717999985238,
-    "model_age_days": 0.06282196302083333,
+    "api_latency_ms": 98.32214600010047,
+    "model_age_days": 0.07329099740740741,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 76,
     "consecutive_errors": 0,
-    "started_at": "2026-12-24T18:52:47.911607+00:00",
+    "started_at": "2026-12-24T19:07:52.236219+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -40,9 +40,9 @@
   "regime": {
     "n_regimes": 7,
     "model_trained": "2026-12-24T17:22:22.681400+00:00",
-    "model_age_days": 0.06282196324074074,
+    "model_age_days": 0.07329099765046296,
     "regime": "strong_bear",
-    "confidence": 0.9999544960410057,
+    "confidence": 0.9999553373041166,
     "confirmed": true,
     "consecutive_bars": 1,
     "flicker_rate": 0,
@@ -57,7 +57,7 @@
   "portfolio": {
     "equity": 96237.925,
     "cash": 88816.24,
-    "buying_power": 376006.48,
+    "buying_power": 376013.97,
     "daily_pnl": 0.0,
     "daily_pnl_pct": 0.0,
     "allocation": 0.07711809039939296,
@@ -791,14 +791,14 @@
   "system": {
     "data_feed_healthy": true,
     "broker_connected": true,
-    "api_latency_ms": 26.63717999985238,
-    "model_age_days": 0.06282196655092592,
+    "api_latency_ms": 98.32214600010047,
+    "model_age_days": 0.07329100159722222,
     "paper": true,
     "mode": "live",
     "market_open": false,
     "bars_processed": 76,
     "consecutive_errors": 0,
-    "started_at": "2026-12-24T18:52:47.911607+00:00",
+    "started_at": "2026-12-24T19:07:52.236219+00:00",
     "symbols": [
       "SPY",
       "QQQ",
@@ -1560,7 +1560,7 @@
   ],
   "freshness": {
     "bar_timestamp": "2026-12-24T00:00:00",
-    "bar_age_hours": 18.88,
+    "bar_age_hours": 19.13,
     "timeframe": "1Day",
     "sip_delay_minutes": 16,
     "publish_cadence": "once per processed bar",
@@ -1575,7 +1575,7 @@
       "state": "closed",
       "label": "Market closed",
       "detail": "Opens in 3.8 days. Orders rest until then.",
-      "hours_until_change": 91.62
+      "hours_until_change": 91.37
     },
     "timeframe": "1Day",
     "acts_on": "the next session open",
@@ -5156,7 +5156,7 @@
     "runs": [
       {
         "id": 251,
-        "started_at": "2026-12-24T18:52:47+00:00",
+        "started_at": "2026-12-24T19:07:52+00:00",
         "finished_at": null,
         "status": "running",
         "mode": "paper",
